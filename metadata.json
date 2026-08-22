@@ -1,0 +1,6 @@
+{
+  "name": "Exam Prep AI",
+  "description": "Five specialized AI agents orchestrating an adaptive study plan, personalized quizzes, doubt resolution, and progress tracking grounded in student lecture notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
